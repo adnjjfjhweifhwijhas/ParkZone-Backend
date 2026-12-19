@@ -13,14 +13,10 @@ class ParkingPlace extends Model
         'place_number',
         'status',
     ];
-
-    // Relation avec Parking
     public function parking(): BelongsTo
     {
         return $this->belongsTo(Parking::class);
     }
-
-    // Relation avec Reservations
     public function reservations(): HasMany
     {
         return $this->hasMany(Reservation::class);

@@ -16,15 +16,12 @@ class Parking extends Model
         'total_places',
         'available_places',
         'price_per_hour',
+        'image'
     ];
-
-    // Un parking possède plusieurs places
     public function places(): HasMany
     {
         return $this->hasMany(ParkingPlace::class);
     }
-
-    // Un parking possède plusieurs réservations
     public function reservations(): HasMany
     {
         return $this->hasMany(Reservation::class);

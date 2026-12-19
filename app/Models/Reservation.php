@@ -18,25 +18,21 @@ class Reservation extends Model
         'total_price',
     ];
 
-    // Relation avec User
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
     }
 
-    // Relation avec Parking
     public function parking(): BelongsTo
     {
         return $this->belongsTo(Parking::class);
     }
 
-    // Relation avec ParkingPlace
     public function parkingPlace(): BelongsTo
     {
         return $this->belongsTo(ParkingPlace::class);
     }
 
-    // Relation avec Payment
     public function payment(): HasOne
     {
         return $this->hasOne(Payment::class);

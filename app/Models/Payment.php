@@ -13,8 +13,6 @@ class Payment extends Model
         'payment_method',
         'status',
     ];
-
-    // Un paiement appartient à une réservation
     public function reservation(): BelongsTo
     {
         return $this->belongsTo(Reservation::class);
